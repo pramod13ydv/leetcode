@@ -12,6 +12,7 @@
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/pramod13ydv/leetcode/tree/master/0001-two-sum) |
+| [0013-roman-to-integer](https://github.com/pramod13ydv/leetcode/tree/master/0013-roman-to-integer) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -23,6 +24,7 @@
 ## Math
 |  |
 | ------- |
+| [0013-roman-to-integer](https://github.com/pramod13ydv/leetcode/tree/master/0013-roman-to-integer) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/pramod13ydv/leetcode/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 ## Bit Manipulation
 |  |
@@ -32,4 +34,8 @@
 |  |
 | ------- |
 | [1920-build-array-from-permutation](https://github.com/pramod13ydv/leetcode/tree/master/1920-build-array-from-permutation) |
+## String
+|  |
+| ------- |
+| [0013-roman-to-integer](https://github.com/pramod13ydv/leetcode/tree/master/0013-roman-to-integer) |
 <!---LeetCode Topics End-->
