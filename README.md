@@ -12,6 +12,7 @@
 | [1480-running-sum-of-1d-array](https://github.com/pramod13ydv/leetcode/tree/master/1480-running-sum-of-1d-array) |
 | [1672-richest-customer-wealth](https://github.com/pramod13ydv/leetcode/tree/master/1672-richest-customer-wealth) |
 | [1920-build-array-from-permutation](https://github.com/pramod13ydv/leetcode/tree/master/1920-build-array-from-permutation) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/pramod13ydv/leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Hash Table
 |  |
 | ------- |
@@ -46,6 +47,7 @@
 | ------- |
 | [0013-roman-to-integer](https://github.com/pramod13ydv/leetcode/tree/master/0013-roman-to-integer) |
 | [1844-replace-all-digits-with-characters](https://github.com/pramod13ydv/leetcode/tree/master/1844-replace-all-digits-with-characters) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/pramod13ydv/leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Linked List
 |  |
 | ------- |
@@ -62,6 +64,7 @@
 |  |
 | ------- |
 | [0088-merge-sorted-array](https://github.com/pramod13ydv/leetcode/tree/master/0088-merge-sorted-array) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/pramod13ydv/leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Sorting
 |  |
 | ------- |
