@@ -13,6 +13,7 @@
 | [1672-richest-customer-wealth](https://github.com/pramod13ydv/leetcode/tree/master/1672-richest-customer-wealth) |
 | [1920-build-array-from-permutation](https://github.com/pramod13ydv/leetcode/tree/master/1920-build-array-from-permutation) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/pramod13ydv/leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2104-sum-of-subarray-ranges](https://github.com/pramod13ydv/leetcode/tree/master/2104-sum-of-subarray-ranges) |
 ## Hash Table
 |  |
 | ------- |
@@ -84,4 +85,12 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/pramod13ydv/leetcode/tree/master/0169-majority-element) |
+## Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/pramod13ydv/leetcode/tree/master/2104-sum-of-subarray-ranges) |
+## Monotonic Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/pramod13ydv/leetcode/tree/master/2104-sum-of-subarray-ranges) |
 <!---LeetCode Topics End-->
