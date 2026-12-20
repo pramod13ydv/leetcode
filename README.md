@@ -33,6 +33,7 @@
 | [0002-add-two-numbers](https://github.com/pramod13ydv/leetcode/tree/master/0002-add-two-numbers) |
 | [0013-roman-to-integer](https://github.com/pramod13ydv/leetcode/tree/master/0013-roman-to-integer) |
 | [0066-plus-one](https://github.com/pramod13ydv/leetcode/tree/master/0066-plus-one) |
+| [0171-excel-sheet-column-number](https://github.com/pramod13ydv/leetcode/tree/master/0171-excel-sheet-column-number) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/pramod13ydv/leetcode/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 ## Bit Manipulation
 |  |
@@ -46,6 +47,7 @@
 |  |
 | ------- |
 | [0013-roman-to-integer](https://github.com/pramod13ydv/leetcode/tree/master/0013-roman-to-integer) |
+| [0171-excel-sheet-column-number](https://github.com/pramod13ydv/leetcode/tree/master/0171-excel-sheet-column-number) |
 | [1844-replace-all-digits-with-characters](https://github.com/pramod13ydv/leetcode/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/pramod13ydv/leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Linked List
