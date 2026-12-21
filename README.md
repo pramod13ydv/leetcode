@@ -52,6 +52,7 @@
 | [0171-excel-sheet-column-number](https://github.com/pramod13ydv/leetcode/tree/master/0171-excel-sheet-column-number) |
 | [1844-replace-all-digits-with-characters](https://github.com/pramod13ydv/leetcode/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/pramod13ydv/leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/pramod13ydv/leetcode/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 ## Linked List
 |  |
 | ------- |
@@ -94,4 +95,8 @@
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/pramod13ydv/leetcode/tree/master/2104-sum-of-subarray-ranges) |
+## Dynamic Programming
+|  |
+| ------- |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/pramod13ydv/leetcode/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 <!---LeetCode Topics End-->
