@@ -9,6 +9,7 @@
 | [0066-plus-one](https://github.com/pramod13ydv/leetcode/tree/master/0066-plus-one) |
 | [0088-merge-sorted-array](https://github.com/pramod13ydv/leetcode/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/pramod13ydv/leetcode/tree/master/0169-majority-element) |
+| [0228-summary-ranges](https://github.com/pramod13ydv/leetcode/tree/master/0228-summary-ranges) |
 | [1480-running-sum-of-1d-array](https://github.com/pramod13ydv/leetcode/tree/master/1480-running-sum-of-1d-array) |
 | [1672-richest-customer-wealth](https://github.com/pramod13ydv/leetcode/tree/master/1672-richest-customer-wealth) |
 | [1920-build-array-from-permutation](https://github.com/pramod13ydv/leetcode/tree/master/1920-build-array-from-permutation) |
