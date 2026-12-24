@@ -10,6 +10,7 @@
 | [0066-plus-one](https://github.com/pramod13ydv/leetcode/tree/master/0066-plus-one) |
 | [0088-merge-sorted-array](https://github.com/pramod13ydv/leetcode/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/pramod13ydv/leetcode/tree/master/0169-majority-element) |
+| [0217-contains-duplicate](https://github.com/pramod13ydv/leetcode/tree/master/0217-contains-duplicate) |
 | [0228-summary-ranges](https://github.com/pramod13ydv/leetcode/tree/master/0228-summary-ranges) |
 | [0414-third-maximum-number](https://github.com/pramod13ydv/leetcode/tree/master/0414-third-maximum-number) |
 | [1480-running-sum-of-1d-array](https://github.com/pramod13ydv/leetcode/tree/master/1480-running-sum-of-1d-array) |
@@ -23,6 +24,7 @@
 | [0001-two-sum](https://github.com/pramod13ydv/leetcode/tree/master/0001-two-sum) |
 | [0013-roman-to-integer](https://github.com/pramod13ydv/leetcode/tree/master/0013-roman-to-integer) |
 | [0169-majority-element](https://github.com/pramod13ydv/leetcode/tree/master/0169-majority-element) |
+| [0217-contains-duplicate](https://github.com/pramod13ydv/leetcode/tree/master/0217-contains-duplicate) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -78,6 +80,7 @@
 | ------- |
 | [0088-merge-sorted-array](https://github.com/pramod13ydv/leetcode/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/pramod13ydv/leetcode/tree/master/0169-majority-element) |
+| [0217-contains-duplicate](https://github.com/pramod13ydv/leetcode/tree/master/0217-contains-duplicate) |
 | [0414-third-maximum-number](https://github.com/pramod13ydv/leetcode/tree/master/0414-third-maximum-number) |
 ## Divide and Conquer
 |  |
