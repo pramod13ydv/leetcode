@@ -40,6 +40,7 @@
 | [0013-roman-to-integer](https://github.com/pramod13ydv/leetcode/tree/master/0013-roman-to-integer) |
 | [0066-plus-one](https://github.com/pramod13ydv/leetcode/tree/master/0066-plus-one) |
 | [0171-excel-sheet-column-number](https://github.com/pramod13ydv/leetcode/tree/master/0171-excel-sheet-column-number) |
+| [0319-bulb-switcher](https://github.com/pramod13ydv/leetcode/tree/master/0319-bulb-switcher) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/pramod13ydv/leetcode/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 ## Bit Manipulation
 |  |
@@ -110,4 +111,8 @@
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/pramod13ydv/leetcode/tree/master/0014-longest-common-prefix) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/pramod13ydv/leetcode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
