@@ -12,6 +12,7 @@
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/pramod13ydv/leetcode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0169-majority-element](https://github.com/pramod13ydv/leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/pramod13ydv/leetcode/tree/master/0217-contains-duplicate) |
+| [0219-contains-duplicate-ii](https://github.com/pramod13ydv/leetcode/tree/master/0219-contains-duplicate-ii) |
 | [0228-summary-ranges](https://github.com/pramod13ydv/leetcode/tree/master/0228-summary-ranges) |
 | [0414-third-maximum-number](https://github.com/pramod13ydv/leetcode/tree/master/0414-third-maximum-number) |
 | [1480-running-sum-of-1d-array](https://github.com/pramod13ydv/leetcode/tree/master/1480-running-sum-of-1d-array) |
@@ -26,6 +27,7 @@
 | [0013-roman-to-integer](https://github.com/pramod13ydv/leetcode/tree/master/0013-roman-to-integer) |
 | [0169-majority-element](https://github.com/pramod13ydv/leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/pramod13ydv/leetcode/tree/master/0217-contains-duplicate) |
+| [0219-contains-duplicate-ii](https://github.com/pramod13ydv/leetcode/tree/master/0219-contains-duplicate-ii) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -129,4 +131,8 @@
 |  |
 | ------- |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/pramod13ydv/leetcode/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+## Sliding Window
+|  |
+| ------- |
+| [0219-contains-duplicate-ii](https://github.com/pramod13ydv/leetcode/tree/master/0219-contains-duplicate-ii) |
 <!---LeetCode Topics End-->
