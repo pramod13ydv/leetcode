@@ -47,6 +47,7 @@
 | [0171-excel-sheet-column-number](https://github.com/pramod13ydv/leetcode/tree/master/0171-excel-sheet-column-number) |
 | [0319-bulb-switcher](https://github.com/pramod13ydv/leetcode/tree/master/0319-bulb-switcher) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/pramod13ydv/leetcode/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
+| [3894-traffic-signal-color](https://github.com/pramod13ydv/leetcode/tree/master/3894-traffic-signal-color) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -56,6 +57,7 @@
 | ------- |
 | [1920-build-array-from-permutation](https://github.com/pramod13ydv/leetcode/tree/master/1920-build-array-from-permutation) |
 | [3842-toggle-light-bulbs](https://github.com/pramod13ydv/leetcode/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/pramod13ydv/leetcode/tree/master/3894-traffic-signal-color) |
 ## String
 |  |
 | ------- |
@@ -65,6 +67,7 @@
 | [1844-replace-all-digits-with-characters](https://github.com/pramod13ydv/leetcode/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/pramod13ydv/leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/pramod13ydv/leetcode/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
+| [3894-traffic-signal-color](https://github.com/pramod13ydv/leetcode/tree/master/3894-traffic-signal-color) |
 ## Linked List
 |  |
 | ------- |
