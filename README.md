@@ -22,6 +22,7 @@
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/pramod13ydv/leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/pramod13ydv/leetcode/tree/master/2104-sum-of-subarray-ranges) |
 | [3842-toggle-light-bulbs](https://github.com/pramod13ydv/leetcode/tree/master/3842-toggle-light-bulbs) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/pramod13ydv/leetcode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Hash Table
 |  |
 | ------- |
@@ -36,6 +37,7 @@
 |  |
 | ------- |
 | [1480-running-sum-of-1d-array](https://github.com/pramod13ydv/leetcode/tree/master/1480-running-sum-of-1d-array) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/pramod13ydv/leetcode/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Matrix
 |  |
 | ------- |
