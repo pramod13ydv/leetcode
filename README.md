@@ -14,6 +14,7 @@
 | [0217-contains-duplicate](https://github.com/pramod13ydv/leetcode/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/pramod13ydv/leetcode/tree/master/0219-contains-duplicate-ii) |
 | [0228-summary-ranges](https://github.com/pramod13ydv/leetcode/tree/master/0228-summary-ranges) |
+| [0268-missing-number](https://github.com/pramod13ydv/leetcode/tree/master/0268-missing-number) |
 | [0414-third-maximum-number](https://github.com/pramod13ydv/leetcode/tree/master/0414-third-maximum-number) |
 | [1480-running-sum-of-1d-array](https://github.com/pramod13ydv/leetcode/tree/master/1480-running-sum-of-1d-array) |
 | [1672-richest-customer-wealth](https://github.com/pramod13ydv/leetcode/tree/master/1672-richest-customer-wealth) |
@@ -29,6 +30,7 @@
 | [0169-majority-element](https://github.com/pramod13ydv/leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/pramod13ydv/leetcode/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/pramod13ydv/leetcode/tree/master/0219-contains-duplicate-ii) |
+| [0268-missing-number](https://github.com/pramod13ydv/leetcode/tree/master/0268-missing-number) |
 | [3842-toggle-light-bulbs](https://github.com/pramod13ydv/leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Prefix Sum
 |  |
@@ -45,12 +47,14 @@
 | [0013-roman-to-integer](https://github.com/pramod13ydv/leetcode/tree/master/0013-roman-to-integer) |
 | [0066-plus-one](https://github.com/pramod13ydv/leetcode/tree/master/0066-plus-one) |
 | [0171-excel-sheet-column-number](https://github.com/pramod13ydv/leetcode/tree/master/0171-excel-sheet-column-number) |
+| [0268-missing-number](https://github.com/pramod13ydv/leetcode/tree/master/0268-missing-number) |
 | [0319-bulb-switcher](https://github.com/pramod13ydv/leetcode/tree/master/0319-bulb-switcher) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/pramod13ydv/leetcode/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [3894-traffic-signal-color](https://github.com/pramod13ydv/leetcode/tree/master/3894-traffic-signal-color) |
 ## Bit Manipulation
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/pramod13ydv/leetcode/tree/master/0268-missing-number) |
 | [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/pramod13ydv/leetcode/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 ## Simulation
 |  |
@@ -80,6 +84,7 @@
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/pramod13ydv/leetcode/tree/master/0035-search-insert-position) |
+| [0268-missing-number](https://github.com/pramod13ydv/leetcode/tree/master/0268-missing-number) |
 ## Two Pointers
 |  |
 | ------- |
@@ -91,6 +96,7 @@
 | [0088-merge-sorted-array](https://github.com/pramod13ydv/leetcode/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/pramod13ydv/leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/pramod13ydv/leetcode/tree/master/0217-contains-duplicate) |
+| [0268-missing-number](https://github.com/pramod13ydv/leetcode/tree/master/0268-missing-number) |
 | [0414-third-maximum-number](https://github.com/pramod13ydv/leetcode/tree/master/0414-third-maximum-number) |
 | [3842-toggle-light-bulbs](https://github.com/pramod13ydv/leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Divide and Conquer
