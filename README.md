@@ -29,6 +29,7 @@
 | [0001-two-sum](https://github.com/pramod13ydv/leetcode/tree/master/0001-two-sum) |
 | [0013-roman-to-integer](https://github.com/pramod13ydv/leetcode/tree/master/0013-roman-to-integer) |
 | [0169-majority-element](https://github.com/pramod13ydv/leetcode/tree/master/0169-majority-element) |
+| [0205-isomorphic-strings](https://github.com/pramod13ydv/leetcode/tree/master/0205-isomorphic-strings) |
 | [0217-contains-duplicate](https://github.com/pramod13ydv/leetcode/tree/master/0217-contains-duplicate) |
 | [0219-contains-duplicate-ii](https://github.com/pramod13ydv/leetcode/tree/master/0219-contains-duplicate-ii) |
 | [0268-missing-number](https://github.com/pramod13ydv/leetcode/tree/master/0268-missing-number) |
@@ -70,6 +71,7 @@
 | [0013-roman-to-integer](https://github.com/pramod13ydv/leetcode/tree/master/0013-roman-to-integer) |
 | [0014-longest-common-prefix](https://github.com/pramod13ydv/leetcode/tree/master/0014-longest-common-prefix) |
 | [0171-excel-sheet-column-number](https://github.com/pramod13ydv/leetcode/tree/master/0171-excel-sheet-column-number) |
+| [0205-isomorphic-strings](https://github.com/pramod13ydv/leetcode/tree/master/0205-isomorphic-strings) |
 | [1844-replace-all-digits-with-characters](https://github.com/pramod13ydv/leetcode/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/pramod13ydv/leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/pramod13ydv/leetcode/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
