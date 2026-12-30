@@ -6,6 +6,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/pramod13ydv/leetcode/tree/master/0001-two-sum) |
 | [0014-longest-common-prefix](https://github.com/pramod13ydv/leetcode/tree/master/0014-longest-common-prefix) |
+| [0016-3sum-closest](https://github.com/pramod13ydv/leetcode/tree/master/0016-3sum-closest) |
 | [0035-search-insert-position](https://github.com/pramod13ydv/leetcode/tree/master/0035-search-insert-position) |
 | [0066-plus-one](https://github.com/pramod13ydv/leetcode/tree/master/0066-plus-one) |
 | [0088-merge-sorted-array](https://github.com/pramod13ydv/leetcode/tree/master/0088-merge-sorted-array) |
@@ -92,11 +93,13 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0016-3sum-closest](https://github.com/pramod13ydv/leetcode/tree/master/0016-3sum-closest) |
 | [0088-merge-sorted-array](https://github.com/pramod13ydv/leetcode/tree/master/0088-merge-sorted-array) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/pramod13ydv/leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Sorting
 |  |
 | ------- |
+| [0016-3sum-closest](https://github.com/pramod13ydv/leetcode/tree/master/0016-3sum-closest) |
 | [0088-merge-sorted-array](https://github.com/pramod13ydv/leetcode/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/pramod13ydv/leetcode/tree/master/0169-majority-element) |
 | [0217-contains-duplicate](https://github.com/pramod13ydv/leetcode/tree/master/0217-contains-duplicate) |
