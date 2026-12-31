@@ -16,6 +16,7 @@
 | [0219-contains-duplicate-ii](https://github.com/pramod13ydv/leetcode/tree/master/0219-contains-duplicate-ii) |
 | [0228-summary-ranges](https://github.com/pramod13ydv/leetcode/tree/master/0228-summary-ranges) |
 | [0268-missing-number](https://github.com/pramod13ydv/leetcode/tree/master/0268-missing-number) |
+| [0283-move-zeroes](https://github.com/pramod13ydv/leetcode/tree/master/0283-move-zeroes) |
 | [0414-third-maximum-number](https://github.com/pramod13ydv/leetcode/tree/master/0414-third-maximum-number) |
 | [1480-running-sum-of-1d-array](https://github.com/pramod13ydv/leetcode/tree/master/1480-running-sum-of-1d-array) |
 | [1672-richest-customer-wealth](https://github.com/pramod13ydv/leetcode/tree/master/1672-richest-customer-wealth) |
@@ -95,6 +96,7 @@
 | ------- |
 | [0016-3sum-closest](https://github.com/pramod13ydv/leetcode/tree/master/0016-3sum-closest) |
 | [0088-merge-sorted-array](https://github.com/pramod13ydv/leetcode/tree/master/0088-merge-sorted-array) |
+| [0283-move-zeroes](https://github.com/pramod13ydv/leetcode/tree/master/0283-move-zeroes) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/pramod13ydv/leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 ## Sorting
 |  |
