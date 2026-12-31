@@ -157,4 +157,8 @@
 |  |
 | ------- |
 | [0219-contains-duplicate-ii](https://github.com/pramod13ydv/leetcode/tree/master/0219-contains-duplicate-ii) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/pramod13ydv/leetcode/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
