@@ -51,6 +51,7 @@
 | [0002-add-two-numbers](https://github.com/pramod13ydv/leetcode/tree/master/0002-add-two-numbers) |
 | [0013-roman-to-integer](https://github.com/pramod13ydv/leetcode/tree/master/0013-roman-to-integer) |
 | [0066-plus-one](https://github.com/pramod13ydv/leetcode/tree/master/0066-plus-one) |
+| [0070-climbing-stairs](https://github.com/pramod13ydv/leetcode/tree/master/0070-climbing-stairs) |
 | [0171-excel-sheet-column-number](https://github.com/pramod13ydv/leetcode/tree/master/0171-excel-sheet-column-number) |
 | [0268-missing-number](https://github.com/pramod13ydv/leetcode/tree/master/0268-missing-number) |
 | [0319-bulb-switcher](https://github.com/pramod13ydv/leetcode/tree/master/0319-bulb-switcher) |
@@ -133,6 +134,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/pramod13ydv/leetcode/tree/master/0070-climbing-stairs) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/pramod13ydv/leetcode/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 ## Trie
 |  |
@@ -166,4 +168,8 @@
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/pramod13ydv/leetcode/tree/master/0278-first-bad-version) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/pramod13ydv/leetcode/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
