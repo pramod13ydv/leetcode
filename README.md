@@ -91,6 +91,7 @@
 | ------- |
 | [0035-search-insert-position](https://github.com/pramod13ydv/leetcode/tree/master/0035-search-insert-position) |
 | [0268-missing-number](https://github.com/pramod13ydv/leetcode/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/pramod13ydv/leetcode/tree/master/0278-first-bad-version) |
 ## Two Pointers
 |  |
 | ------- |
@@ -161,4 +162,8 @@
 |  |
 | ------- |
 | [1791-find-center-of-star-graph](https://github.com/pramod13ydv/leetcode/tree/master/1791-find-center-of-star-graph) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/pramod13ydv/leetcode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
