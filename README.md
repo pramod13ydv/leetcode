@@ -37,6 +37,7 @@
 | [0219-contains-duplicate-ii](https://github.com/pramod13ydv/leetcode/tree/master/0219-contains-duplicate-ii) |
 | [0268-missing-number](https://github.com/pramod13ydv/leetcode/tree/master/0268-missing-number) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/pramod13ydv/leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
+| [1796-second-largest-digit-in-a-string](https://github.com/pramod13ydv/leetcode/tree/master/1796-second-largest-digit-in-a-string) |
 | [3842-toggle-light-bulbs](https://github.com/pramod13ydv/leetcode/tree/master/3842-toggle-light-bulbs) |
 ## Prefix Sum
 |  |
@@ -77,6 +78,7 @@
 | [0014-longest-common-prefix](https://github.com/pramod13ydv/leetcode/tree/master/0014-longest-common-prefix) |
 | [0171-excel-sheet-column-number](https://github.com/pramod13ydv/leetcode/tree/master/0171-excel-sheet-column-number) |
 | [0205-isomorphic-strings](https://github.com/pramod13ydv/leetcode/tree/master/0205-isomorphic-strings) |
+| [1796-second-largest-digit-in-a-string](https://github.com/pramod13ydv/leetcode/tree/master/1796-second-largest-digit-in-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/pramod13ydv/leetcode/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/pramod13ydv/leetcode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/pramod13ydv/leetcode/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
